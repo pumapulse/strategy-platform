@@ -22,7 +22,7 @@ VITE_API_URL=https://YOUR_DOMAIN.vercel.app/api
 **backend/src/index.js:**
 Update CORS origin to include your domain:
 ```javascript
-origin: ['https://YOUR_DOMAIN.vercel.app']
+origin:['https://YOUR_DOMAIN.vercel.app']
 ```
 
 ### 3. Deployment Steps
