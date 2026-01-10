@@ -61,6 +61,7 @@ Express backend with JWT authentication and Supabase database.
 }
 ```
 
+
 **GET /api/auth/profile**
 Headers: `Authorization: Bearer <token>`
 
