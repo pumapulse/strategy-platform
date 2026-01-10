@@ -6,6 +6,7 @@ dotenv.config();
 
 const API_URL = 'http://localhost:3001/api/strategies';
 
+
 const strategies = [
   {
     id: 1,
