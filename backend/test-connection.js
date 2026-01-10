@@ -9,6 +9,7 @@ const supabase = createClient(
   process.env.SUPABASE_ANON_KEY
 );
 
+
 async function testConnection() {
   console.log('🔍 Testing Supabase Connection...\n');
   
