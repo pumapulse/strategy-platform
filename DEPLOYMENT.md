@@ -31,7 +31,7 @@ vercel
 Go to your project settings and add:
 
 **Production Environment Variables:**
-- `SUPABASE_URL` = `https://your-project.supabase.co`
+- `SUPABASE_URL` =`https://your-project.supabase.co`
 - `SUPABASE_ANON_KEY` = `your_supabase_anon_key`
 - `JWT_SECRET` = `your_secure_jwt_secret`
 - `NODE_ENV` = `production`
